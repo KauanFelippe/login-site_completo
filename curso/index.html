@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exemplo de Produtos</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+.card-img-top{
+  height:300px;
+  width:100%;
+  object-fit:contain;
+  background-color:#f8f9fa;
+}
+.carousel .card{
+height: 100%;
+}
+.carousel .card-body{
+display: flex;
+flex-direction: column;
+justify-content: space-between; /* separa os elementos dentro do card verticalmente */
+}
+</style>
+</head>
+
+<body class="bg-dark">
+
+<header class="bg-white py-4">
+<div class="container d-flex justify-content-center">
+<img src="casas.bahia.webp" alt="Logo" style="height:60px;">
+</div>
+</header>
+
+<div class="container py-5">
+<h1 class="text-center mb-4 text-light">Produtos da Loja</h1>
+
+<div class="row">
+
+<!-- Card 1 -->
+<div class="col-md-4 mb-3">
+<div class="card">
+<img src="gabinete.webp" class="card-img-top" alt="Asus">
+<div class="card-body text-center">
+<h5 class="card-title">Gabinete Aquário</h5>
+<h5 class="alert alert-info py-1">R$ 400,00</h5>
+</div>
+</div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-md-4 mb-3">
+<div class="card">
+<img src="teclado2.webp" class="card-img-top" alt="Samsung">
+<div class="card-body text-center">
+<h5 class="card-title">Teclado Mecânico</h5>
+<h5 class="alert alert-info py-1">R$ 70,00</h5>
+</div>
+</div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-md-4 mb-3">
+<div class="card">
+<img src="mouse.webp" class="card-img-top" alt="Dell">
+<div class="card-body text-center">
+<h5 class="card-title">Mouse Attack Shark</h5>
+<h5 class="alert alert-info py-1">R$ 110,00</h5>
+</div>
+</div>
+</div>
+
+<!-- Card 4 -->
+<div class="col-md-4 mb-3">
+<div class="card">
+<img src="placa de video.webp" class="card-img-top" alt="Mouse">
+<div class="card-body text-center">
+<h5 class="card-title">Placa de Video 5060</h5>
+<h5 class="alert alert-info py-1">R$ 2,300,00</h5>
+</div>
+</div>
+</div>
+
+<!-- Card 5 -->
+<div class="col-md-4 mb-3">
+<div class="card">
+<img src="fonte.webp" class="card-img-top" alt="Fone">
+<div class="card-body text-center">
+<h5 class="card-title">Fonte 600w golden</h5>
+<h5 class="alert alert-info py-1">R$ 500,00</h5>
+</div>
+</div>
+</div>
+
+<!-- Card 6 -->
+<div class="col-md-4 mb-3">
+<div class="card">
+<img src="placa-mae.webp" class="card-img-top" alt="Teclado">
+<div class="card-body text-center">
+<h5 class="card-title">Placa Mãe</h5>
+<h5 class="alert alert-info py-1">R$ 350,00</h5>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- CARROSSEL DE OFERTAS -->
+
+<div class="container pb-5"> <!-- pb é padding bottom-->
+<h2 class="text-light mb-4">Ofertas da Semana</h2> <!-- mb margin bottom-->
+
+<div id="carouselProdutos" class="carousel slide"><!--id="carouselProdutos" será usado para passar o carrossel-->
+
+<div class="carousel-inner"> <!-- carousel inner guarda todos os cards do carrossel-->
+
+<!-- Slide 1 -->
+<div class="carousel-item active"><!--carousel-item active é o carrossel que ficará ativo assim que carrega a página-->
+<div class="row g-3">
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="cadeira2.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h6>Cadeira Argonômica</h6>
+<p class="text-muted text-decoration-line-through">R$ 500,00</p><!--text muted deixa a cor mais clara-->
+<!--text-decoration-line-througn risca o preço-->
+<div class="alert alert-success py-1">R$ 450,00</div>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="mesa.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h6>Mesa de Escritório</h6>
+<p class="text-muted text-decoration-line-through">R$ 100,00</p>
+<div class="alert alert-success py-1">R$ 95,00</div>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="fone.webp" class="card-img-top">
+<div class="card-body text-center">
+<h6>Fone Bluetooth</h6>
+<p class="text-muted text-decoration-line-through">R$ 130,00</p>
+<div class="alert alert-success py-1">R$ 120,00</div>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="ps5.webp" class="card-img-top">
+<div class="card-body text-center">
+<h6>Play Station 5</h6>
+<p class="text-muted text-decoration-line-through">R$ 5,000,00</p>
+<div class="alert alert-success py-1">R$ 4,500,00</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Slide 2 -->
+<div class="carousel-item">
+<div class="row g-3">
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="xbox-s.webp" class="card-img-top">
+<div class="card-body text-center">
+<h6>Xbox Series S</h6>
+<p class="text-muted text-decoration-line-through">R$ 4,600,00</p>
+<div class="alert alert-success py-1">R$ 4,000,00</div>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="nintendo.webp" class="card-img-top">
+<div class="card-body text-center">
+<h6>Nintendo Switch </h6>
+<p class="text-muted text-decoration-line-through">R$ 3,000,00</p>
+<div class="alert alert-success py-1">R$ 2,500,00</div>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="coller.webp" class="card-img-top">
+<div class="card-body text-center">
+<h6>Water Coller</h6>
+<p class="text-muted text-decoration-line-through">R$ 60,00</p>
+<div class="alert alert-success py-1">R$ 50,00</div>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3">
+<div class="card">
+<img src="controle.webp" class="card-img-top">
+<div class="card-body text-center">
+<h6>Controle Gamer</h6>
+<p class="text-muted text-decoration-line-through">R$ 120,00</p>
+<div class="alert alert-success py-1">R$ 100,00</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselProdutos" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselProdutos" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+</div>
+<footer class="bg-white text-dark py-4 mt-auto">
+<div class="container text-center">
+&copy; 2026  Todos os direitos reservados.
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
